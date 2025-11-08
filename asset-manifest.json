@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/jarurat-care/static/css/main.88aa84f5.css",
+    "main.js": "/jarurat-care/static/js/main.21a06c3c.js",
+    "static/media/contact-form.jpg": "/jarurat-care/static/media/contact-form.49ebe09dadc250adb8f7.jpg",
+    "index.html": "/jarurat-care/index.html",
+    "main.88aa84f5.css.map": "/jarurat-care/static/css/main.88aa84f5.css.map",
+    "main.21a06c3c.js.map": "/jarurat-care/static/js/main.21a06c3c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88aa84f5.css",
+    "static/js/main.21a06c3c.js"
+  ]
+}
